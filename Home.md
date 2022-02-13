@@ -1,1 +1,1 @@
-Welcome to theSUPER BITCOIN BROWSER wiki!
+Welcome to theS BROWSER COIN COMPANY.COM wiki!
